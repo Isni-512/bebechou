@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Timeline — 1 an</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <script src="js/timeline.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">💖 Nous Deux</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="timeline.html" class="active">Timeline</a></li>
+      <li><a href="favorites.html">Dates favorites</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="gallery.html">Galerie</a></li>
+      <li><a href="letter.html">Lettre</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="timeline-wrap">
+    <h1>Notre année — Timeline</h1>
+
+    <div class="line-wrap">
+      <div class="line"></div>
+      <div id="events" class="events">
+        <div class="ev" style="left:4%">
+          <img src="images/t1.jpeg" alt="">
+          <div class="ev-meta"><strong>26 Nov 2024</strong><p>Rencontre</p></div>
+        </div>
+        <div class="ev" style="left:35%">
+          <img src="images/t2.jpeg" alt="">
+          <div class="ev-meta"><strong>14 Fév 2025</strong><p>Saint-Valentin</p></div>
+        </div>
+        <div class="ev" style="left:68%">
+          <img src="images/t3.jpeg" alt="">
+          <div class="ev-meta"><strong>10 Juin 2025</strong><p>Voyage</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="legend">
+      <label>Légende / Notes</label>
+      <textarea id="legend">26/11 — Premier rendez-vous
+14/02 — Saint-Valentin
+10/06 — Voyage</textarea>
+
+      <div class="add">
+        <input id="evDate" type="date">
+        <input id="evLabel" placeholder="Titre (ex: 'Picnic')">
+        <input id="evImg" placeholder="Nom image (ex: t4.jpeg)">
+        <button id="addEv">Ajouter</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">© Eunice & Eliel</footer>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+:root{
+  --page-bg: #f6f2ee;    /* par défaut (tu peux override par page) */
+  --page-fore: #1b1b1b;
+  --accent: #7b6b5a;
+  --muted: #a79c92;
+  --hand: "Patrick Hand", cursive;
+  --ui-radius: 10px;
+}
+
+/* reset / util */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;background:var(--page-bg);color:var(--page-fore)}
+a{color:inherit;text-decoration:none}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;border-bottom:1px solid rgba(0,0,0,0.06)}
+.site-header .brand{font-weight:700;letter-spacing:0.6px}
+.main-nav a{margin-left:14px;font-weight:600}
+main{padding:28px;min-height:calc(100vh - 140px)}
+.site-footer{text-align:center;padding:14px;color:var(--muted);font-size:14px;border-top:1px solid rgba(0,0,0,0.03)}
+/* small screens */
+@media (max-width:720px){ .main-nav{display:none} .site-header{justify-content:center} main{padding:18px} }

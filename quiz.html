@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz — 1 an</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">💖 Nous Deux</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="favorites.html">Dates</a></li>
+      <li><a href="quiz.html" class="active">Quiz</a></li>
+      <li><a href="gallery.html">Galerie</a></li>
+      <li><a href="letter.html">Lettre</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="quiz-list">
+    <h1>Questions pour jouer</h1>
+    <div class="q-card">1. What's is the one thing you wish I understood better about you?</div>
+    <div class="q-card">2. When was the last time you felt seen, heard or cherished by me?</div>
+    <div class="q-card">3. Do you feel emotionally safe with me truly? If not, where have I made it hard?</div>
+    <div class="q-card">4. Quelle est la chose que tu aimes le plus dans notre relation?</div>
+    <div class="q-card">5. Quelle différence entre nous aimes-tu particulièrement?</div>
+    <div class="q-card">6. Have you ever told me a lie to protect my feelings?</div>
+    <div class="q-card">7. Is there anything about me that still scares you a little?</div>
+    <div class="q-card">8. What’s something small that makes you feel loved?</div>
+    <div class="q-card">9. What tiny detail about the first time we met do you still remember?</div>
+
+    <div class="add-question">
+      <input id="newQ" placeholder="Ajouter une question...">
+      <button id="addQ">Ajouter</button>
+    </div>
+  </section>
+</main>
+
+<script>
+document.getElementById('addQ').addEventListener('click', () => {
+  const v = document.getElementById('newQ').value.trim();
+  if (!v) return;
+  const node = document.createElement('div');
+  node.className = 'q-card';
+  node.textContent = (document.querySelectorAll('.q-card').length + 1) + '. ' + v;
+  document.querySelector('.quiz-list').insertBefore(node, document.querySelector('.add-question'));
+  document.getElementById('newQ').value = '';
+});
+</script>
+
+<footer class="site-footer">Pour rire ensemble — Eunice</footer>
+
+</body>
+</html>

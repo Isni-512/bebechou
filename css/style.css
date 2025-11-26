@@ -1,0 +1,93 @@
+/* ================================ */
+/* RESET / BASE */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; background: #f6f2ee; color: #1b1b1b; }
+
+/* ================================ */
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* logo à gauche, nav à droite */
+  align-items: center;
+  padding: 20px 50px; /* plus d'espace horizontal */
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(6px);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  white-space: nowrap; /* toujours sur une seule ligne */
+}
+
+/* Liens NAV */
+.nav-links {
+  display: flex;
+  gap: 40px; /* espace entre chaque lien */
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px; /* texte plus grand */
+  padding: 8px 12px;
+}
+
+.active { color: #ffb6c1; font-weight: bold; }
+
+/* ================================ */
+/* SLIDESHOW */
+.slideshow-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.slideshow-container img.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  z-index: 1;
+}
+
+.slideshow-container img.slide.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+.slideshow-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.15);
+  z-index: 3;
+}
+
+/* ================================ */
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 25px; /* moins d'espace sur mobile */
+  }
+
+  .nav-links {
+    gap: 25px; /* réduire espace entre liens sur mobile */
+  }
+
+  .nav-links a {
+    font-size: 18px;
+    padding: 6px 8px;
+  }
+}

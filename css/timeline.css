@@ -1,0 +1,146 @@
+/* Variables spécifiques à la page */
+:root {
+  --page-bg: #fffaf7;
+  --page-fore: #1b1b1b;
+  --accent: #7b6b5a;
+}
+
+/* Timeline wrapper */
+.timeline-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Ligne centrale */
+.line-wrap {
+  position: relative;
+  padding: 40px 20px 80px;
+}
+.line {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 60px;
+  height: 6px;
+  background: linear-gradient(90deg, var(--accent), rgba(0,0,0,0.06));
+  border-radius: 4px;
+}
+
+/* Événements */
+.events {
+  position: relative;
+  height: 200px;
+}
+.ev {
+  position: absolute;
+  top: 0;
+  transform: translateY(-20%);
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.ev img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.ev .ev-meta {
+  background: rgba(255,255,255,0.9);
+  padding: 8px;
+  border-radius: 8px;
+  text-align: center;
+  color: #111;
+}
+
+/* Légende et ajout d'événements */
+.legend {
+  margin-top: 40px;
+}
+.legend textarea {
+  width: 100%;
+  min-height: 110px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+.add {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.add input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+.add button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ================================ */
+/* NAVBAR identique à l'accueil */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(6px);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 8px 12px;
+}
+
+.nav-links a.active {
+  color: #ffb6c1;
+  font-weight: bold;
+}
+
+/* Padding top pour ne pas cacher le contenu derrière navbar */
+main {
+  padding-top: 90px; /* hauteur navbar */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 25px;
+  }
+  .nav-links {
+    gap: 25px;
+  }
+  .nav-links a {
+    font-size: 18px;
+    padding: 6px 8px;
+  }
+}
